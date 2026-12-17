@@ -17,18 +17,33 @@
     "useNewsSearch": true,
     "autoRunMinutes": 0
   },
-  "cash": 80478.57999999999,
-  "positions": {
-    "AAPL": {
-      "shares": 26,
-      "avgCost": 342.83
-    },
-    "AMZN": {
-      "shares": 35,
-      "avgCost": 253.81999999999996
-    }
-  },
+  "cash": 98143.76999999999,
+  "positions": {},
   "trades": [
+    {
+      "id": "1797531380875-n5kkq",
+      "time": "2026-12-17T18:16:20.875Z",
+      "symbol": "AMZN",
+      "side": "sell",
+      "shares": 35,
+      "price": 259.77,
+      "reason": "Trend turned down: 20-day average ($254.81) fell below the 50-day ($256.39).",
+      "source": "strategy",
+      "confidence": 0.6,
+      "realizedPnl": 208.25
+    },
+    {
+      "id": "1797531380875-cim90",
+      "time": "2026-12-17T18:16:20.875Z",
+      "symbol": "AAPL",
+      "side": "sell",
+      "shares": 26,
+      "price": 329.74,
+      "reason": "Trend turned down: 20-day average ($345.52) fell below the 50-day ($345.57).",
+      "source": "strategy",
+      "confidence": 0.6,
+      "realizedPnl": -340.34
+    },
     {
       "id": "1795208306582-khxj1",
       "time": "2026-11-20T20:58:26.582Z",
@@ -127,6 +142,91 @@
     }
   ],
   "runs": [
+    {
+      "time": "2026-12-17T18:16:20.725Z",
+      "trigger": "auto",
+      "engine": "Backup strategy",
+      "priceSource": "Yahoo",
+      "marketView": "Backup strategy (no Claude API key set): simple moving-average trend following.",
+      "decisions": [
+        {
+          "symbol": "AAPL",
+          "action": "sell",
+          "shares": 26,
+          "confidence": 0.6,
+          "reason": "Trend turned down: 20-day average ($345.52) fell below the 50-day ($345.57).",
+          "source": "strategy"
+        },
+        {
+          "symbol": "MSFT",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "NVDA",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "AMZN",
+          "action": "sell",
+          "shares": 35,
+          "confidence": 0.6,
+          "reason": "Trend turned down: 20-day average ($254.81) fell below the 50-day ($256.39).",
+          "source": "strategy"
+        },
+        {
+          "symbol": "GOOGL",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "SPY",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        }
+      ],
+      "executed": [
+        {
+          "id": "1797531380875-cim90",
+          "time": "2026-12-17T18:16:20.875Z",
+          "symbol": "AAPL",
+          "side": "sell",
+          "shares": 26,
+          "price": 329.74,
+          "reason": "Trend turned down: 20-day average ($345.52) fell below the 50-day ($345.57).",
+          "source": "strategy",
+          "confidence": 0.6,
+          "realizedPnl": -340.34
+        },
+        {
+          "id": "1797531380875-n5kkq",
+          "time": "2026-12-17T18:16:20.875Z",
+          "symbol": "AMZN",
+          "side": "sell",
+          "shares": 35,
+          "price": 259.77,
+          "reason": "Trend turned down: 20-day average ($254.81) fell below the 50-day ($256.39).",
+          "source": "strategy",
+          "confidence": 0.6,
+          "realizedPnl": 208.25
+        }
+      ],
+      "rejected": [],
+      "errors": []
+    },
     {
       "time": "2026-12-03T15:45:00.217Z",
       "trigger": "auto",
@@ -1196,14 +1296,18 @@
     {
       "time": "2026-12-03T15:45:00.217Z",
       "value": 98471.24
+    },
+    {
+      "time": "2026-12-17T18:16:20.725Z",
+      "value": 98143.77
     }
   ],
   "lastPrices": {
-    "AAPL": 344.61,
-    "MSFT": 467.37,
-    "NVDA": 148.69,
-    "AMZN": 258.08,
-    "GOOGL": 290.75,
-    "SPY": 735.89
+    "AAPL": 329.74,
+    "MSFT": 441.32,
+    "NVDA": 137.41,
+    "AMZN": 259.77,
+    "GOOGL": 278.36,
+    "SPY": 717.27
   }
 }
