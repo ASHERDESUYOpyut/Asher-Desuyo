@@ -160,6 +160,66 @@
   ],
   "runs": [
     {
+      "time": "2026-12-24T19:27:21.522Z",
+      "trigger": "auto",
+      "engine": "Backup strategy",
+      "priceSource": "Yahoo",
+      "marketView": "Backup strategy (no Claude API key set): simple moving-average trend following.",
+      "decisions": [
+        {
+          "symbol": "AAPL",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "MSFT",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "NVDA",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "AMZN",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "Uptrend still intact.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "GOOGL",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        },
+        {
+          "symbol": "SPY",
+          "action": "hold",
+          "shares": 0,
+          "confidence": 0.5,
+          "reason": "No clear uptrend yet.",
+          "source": "strategy"
+        }
+      ],
+      "executed": [],
+      "rejected": [],
+      "errors": []
+    },
+    {
       "time": "2026-12-23T19:30:18.335Z",
       "trigger": "auto",
       "engine": "Backup strategy",
@@ -1522,14 +1582,18 @@
     {
       "time": "2026-12-23T19:30:18.335Z",
       "value": 98149.21
+    },
+    {
+      "time": "2026-12-24T19:27:21.522Z",
+      "value": 98212.57
     }
   ],
   "lastPrices": {
-    "AAPL": 342.9,
-    "MSFT": 458.96,
-    "NVDA": 138.7,
-    "AMZN": 272.23,
-    "GOOGL": 289.23,
-    "SPY": 732.61
+    "AAPL": 345.67,
+    "MSFT": 466.63,
+    "NVDA": 141.83,
+    "AMZN": 274.21,
+    "GOOGL": 292.91,
+    "SPY": 740.23
   }
 }
